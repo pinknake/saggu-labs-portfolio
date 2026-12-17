@@ -1,0 +1,8 @@
+{
+  "name": "Saggu Labs Portfolio",
+  "description": "Imported from pinknake/saggu-labs-portfolio",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saggu Labs — Web &amp; Android Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Saggu Labs showcasing web applications, Android tools, and interactive mobile experiences including Khata Mitra Pro, GMusic Pro, BharatVerse, and Highway Rush."
+    />
+    <meta property="og:title" content="Saggu Labs — Web &amp; Android Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore web and Android projects crafted by Saggu Labs: Khata Mitra Pro, GMusic Pro, BharatVerse, and Highway Rush."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./js/projects.js"></script>
+    <script defer src="./js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="ambient-backdrop" aria-hidden="true"></div>
+    <div class="ambient-grid" aria-hidden="true"></div>
+
+    <!-- Top Navigation Bar -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-wordmark">Saggu Labs</a>
+
+        <nav class="nav-desktop" aria-label="Primary navigation">
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#apps" class="nav-link">Apps &amp; Web</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary btn-sm btn-header-cta">Get in Touch</a>
+          <button
+            id="menu-toggle"
+            class="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+            <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="6" y1="6" x2="18" y2="18" />
+              <line x1="18" y1="6" x2="6" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="mobile-menu" hidden>
+        <nav class="mobile-nav-list" aria-label="Mobile navigation">
+          <a href="#projects" class="mobile-nav-link">Projects</a>
+          <a href="#apps" class="mobile-nav-link">Apps &amp; Websites</a>
+          <a href="#about" class="mobile-nav-link">About Developer</a>
+          <a href="#skills" class="mobile-nav-link">Skills &amp; Tech</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+        </nav>
+        <a href="#contact" class="btn btn-primary mobile-menu-cta">Get in Touch</a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- 1. Hero Section -->
+      <section id="top" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">Independent Developer Studio</p>
+            <h1 class="hero-title">
+              Crafting practical <span class="text-gradient">web apps, Android tools</span>, and interactive games.
+            </h1>
+            <p class="hero-description">
+              Saggu Labs builds lightweight, responsive software with a focus on everyday utility, clean
+              interfaces, and dependable performance across phones, tablets, and desktop browsers.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">Explore Featured Work</a>
+              <a
+                href="https://github.com/pinknake"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                GitHub Profile
+              </a>
+            </div>
+            <div class="hero-meta-line">
+              <span>Web Applications</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Android Apps &amp; Games</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Static &amp; Open-Source Builds</span>
+            </div>
+          </div>
+
+          <div class="hero-visual-frame">
+            <img
+              src="./src/assets/images/hero_studio_visual_1797487053083.jpg"
+              alt="Layered dark glass geometric studio visual representing Saggu Labs"
+              class="hero-visual-img"
+              referrerpolicy="no-referrer"
+            />
+            <div class="hero-visual-caption">
+              <div>
+                <div class="hero-visual-label">Saggu Labs Studio</div>
+                <div class="hero-visual-sub">Bookkeeping · Audio · Messaging · Mobile Play</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Featured Projects -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header section-header--split reveal">
+            <div>
+              <p class="eyebrow">Selected Work</p>
+              <h2 class="section-title">Featured Projects</h2>
+              <p class="section-lead">
+                Live web builds, open-source repositories, and Android releases created under Saggu Labs.
+              </p>
+            </div>
+
+            <div class="filter-bar" role="group" aria-label="Filter projects by platform">
+              <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+                All Projects
+              </button>
+              <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">
+                Web &amp; Cross-Platform
+              </button>
+              <button type="button" class="filter-btn" data-filter="android" aria-pressed="false">
+                Android
+              </button>
+            </div>
+          </div>
+
+          <div id="projects-grid" class="projects-grid reveal"></div>
+        </div>
+      </section>
+
+      <!-- 3. Apps and Websites -->
+      <section id="apps" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow">Platforms &amp; Releases</p>
+            <h2 class="section-title">Apps and Websites</h2>
+            <p class="section-lead">
+              A clear breakdown of browser-ready web experiences and Android builds maintained by Saggu Labs.
+            </p>
+          </div>
+
+          <div class="directory-grid reveal">
+            <div class="glass-card directory-column">
+              <h3 class="directory-heading">Web Applications &amp; Demos</h3>
+              <p class="directory-sub">Accessible directly in modern desktop and mobile browsers.</p>
+              <ul id="web-apps-list" class="directory-list"></ul>
+            </div>
+
+            <div class="glass-card directory-column">
+              <h3 class="directory-heading">Android Apps &amp; Games</h3>
+              <p class="directory-sub">Designed around touch navigation and mobile screen ergonomics.</p>
+              <ul id="android-apps-list" class="directory-list"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. About the Developer -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow">Studio &amp; Philosophy</p>
+            <h2 class="section-title">About the Developer</h2>
+          </div>
+
+          <div class="about-grid reveal">
+            <div class="about-prose">
+              <p>
+                Saggu Labs is an independent software studio focused on turning real everyday ideas into
+                functional web applications and Android experiences. From digital bookkeeping in Khata Mitra
+                Pro to audio playback in GMusic Pro, messaging in BharatVerse, and arcade action in Highway
+                Rush, each release prioritizes clarity and usability.
+              </p>
+              <p>
+                Rather than relying on heavy frameworks or unnecessary server complexity, projects are built
+                with clean web fundamentals, responsive layouts, and maintainable codebases hosted openly on
+                GitHub.
+              </p>
+            </div>
+
+            <div class="principles-list">
+              <div class="principle-row">
+                <h3 class="principle-title">01. Static-First Simplicity</h3>
+                <p class="principle-desc">
+                  Fast-loading sites powered by standard HTML, CSS, and vanilla JavaScript with zero server bloat.
+                </p>
+              </div>
+              <div class="principle-row">
+                <h3 class="principle-title">02. Responsive Across Devices</h3>
+                <p class="principle-desc">
+                  Interfaces tested to feel natural on Android phones, tablets, and widescreen desktops.
+                </p>
+              </div>
+              <div class="principle-row">
+                <h3 class="principle-title">03. Practical Everyday Focus</h3>
+                <p class="principle-desc">
+                  Building tools and entertainment people can open and understand immediately without clutter.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Skills and Technologies -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow">Core Capabilities</p>
+            <h2 class="section-title">Skills and Technologies</h2>
+            <p class="section-lead">
+              The languages, platform workflows, and interface practices behind Saggu Labs projects.
+            </p>
+          </div>
+
+          <div class="skills-grid reveal">
+            <div class="glass-card skill-group">
+              <h3 class="skill-group-title">Frontend Web</h3>
+              <ul class="skill-items">
+                <li>Semantic HTML5</li>
+                <li>Modern CSS3 &amp; Grid</li>
+                <li>Vanilla JavaScript (ES6+)</li>
+                <li>Responsive Web Design</li>
+              </ul>
+            </div>
+
+            <div class="glass-card skill-group">
+              <h3 class="skill-group-title">Mobile &amp; Games</h3>
+              <ul class="skill-items">
+                <li>Android App Development</li>
+                <li>Mobile Touch Interfaces</li>
+                <li>2D Arcade Game Loops</li>
+                <li>Cross-Platform Web &amp; Mobile</li>
+              </ul>
+            </div>
+
+            <div class="glass-card skill-group">
+              <h3 class="skill-group-title">UI &amp; Experience</h3>
+              <ul class="skill-items">
+                <li>Dark-Mode Interface Systems</li>
+                <li>Accessible Keyboard Navigation</li>
+                <li>Web Audio &amp; Media Controls</li>
+                <li>Smooth Motion &amp; Transitions</li>
+              </ul>
+            </div>
+
+            <div class="glass-card skill-group">
+              <h3 class="skill-group-title">Tooling &amp; Hosting</h3>
+              <ul class="skill-items">
+                <li>Git &amp; GitHub Workflows</li>
+                <li>GitHub Pages Static Hosting</li>
+                <li>Modular Project Architecture</li>
+                <li>Browser Performance Debugging</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Contact Section -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="eyebrow">Collaborate &amp; Connect</p>
+            <h2 class="section-title">Contact Saggu Labs</h2>
+            <p class="section-lead">
+              Explore the source repositories on GitHub or prepare a structured project inquiry below.
+            </p>
+          </div>
+
+          <div class="contact-grid reveal">
+            <div class="glass-card contact-panel">
+              <h3>Verified Links</h3>
+              <p>
+                All public codebases and live project demos for Saggu Labs are maintained directly through
+                GitHub.
+              </p>
+              <ul class="contact-links-list">
+                <li>
+                  <span class="contact-link-label">GitHub Profile</span>
+                  <a
+                    href="https://github.com/pinknake"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-link"
+                  >
+                    github.com/pinknake
+                  </a>
+                </li>
+                <li>
+                  <span class="contact-link-label">Khata Mitra Pro</span>
+                  <a
+                    href="https://github.com/pinknake/khatamitra"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-link"
+                  >
+                    Repository
+                  </a>
+                </li>
+                <li>
+                  <span class="contact-link-label">GMusic Pro</span>
+                  <a
+                    href="https://github.com/pinknake/Globalmusic"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-link"
+                  >
+                    Repository
+                  </a>
+                </li>
+                <li>
+                  <span class="contact-link-label">BharatVerse</span>
+                  <a
+                    href="https://github.com/pinknake/vchats"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-link"
+                  >
+                    Repository
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="glass-card contact-panel">
+              <h3>Prepare an Inquiry Brief</h3>
+              <p>
+                Draft your note locally and copy a formatted brief with one click—no third-party backend
+                required.
+              </p>
+              <form id="inquiry-form" class="brief-form" novalidate>
+                <div class="field">
+                  <label for="visitor-name">Your Name</label>
+                  <input id="visitor-name" name="name" type="text" placeholder="Enter your name" required />
+                </div>
+
+                <div class="field">
+                  <label for="inquiry-topic">Topic</label>
+                  <select id="inquiry-topic" name="topic">
+                    <option value="Web Application">Web Application</option>
+                    <option value="Android App or Game">Android App or Game</option>
+                    <option value="Open-Source Collaboration">Open-Source Collaboration</option>
+                    <option value="Project Feedback">Project Feedback</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="inquiry-message">Message</label>
+                  <textarea
+                    id="inquiry-message"
+                    name="message"
+                    placeholder="Share a short overview of what you would like to discuss..."
+                    required
+                  ></textarea>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary btn-sm">Copy Inquiry Brief</button>
+                  <a
+                    href="https://github.com/pinknake"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary btn-sm"
+                  >
+                    Open GitHub
+                  </a>
+                </div>
+                <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 7. Professional Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <h2 class="footer-brand">Saggu Labs</h2>
+            <p class="footer-tagline">
+              Independent studio crafting web applications, Android tools, and mobile games with clean
+              engineering.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-col-title">Navigation</h3>
+            <ul class="footer-links">
+              <li><a href="#projects">Featured Projects</a></li>
+              <li><a href="#apps">Apps &amp; Websites</a></li>
+              <li><a href="#about">About the Developer</a></li>
+              <li><a href="#skills">Skills &amp; Technologies</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-col-title">Projects &amp; Source</h3>
+            <ul class="footer-links">
+              <li>
+                <a href="https://pinknake.github.io/khatamitra/" target="_blank" rel="noopener noreferrer">
+                  Khata Mitra Pro
+                </a>
+              </li>
+              <li>
+                <a href="https://pinknake.github.io/Globalmusic/" target="_blank" rel="noopener noreferrer">
+                  GMusic Pro
+                </a>
+              </li>
+              <li>
+                <a href="https://vchats.ct.ws/" target="_blank" rel="noopener noreferrer">
+                  BharatVerse
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/pinknake" target="_blank" rel="noopener noreferrer">
+                  GitHub (@pinknake)
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 Saggu Labs. All rights reserved.</span>
+          <span>Static HTML, CSS &amp; Vanilla JS · GitHub Pages Ready</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Overview Modal -->
+    <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h3 id="modal-title" class="modal-title"></h3>
+          <button id="modal-close" type="button" class="modal-close" aria-label="Close project details">
+            &#10005;
+          </button>
+        </div>
+        <div class="modal-media">
+          <img id="modal-image" src="" alt="" referrerpolicy="no-referrer" />
+        </div>
+        <div class="modal-body">
+          <div id="modal-meta" class="project-meta"></div>
+          <p id="modal-description" class="project-desc"></p>
+          <ul id="modal-highlights" class="modal-highlights"></ul>
+          <div id="modal-actions" class="project-actions"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
